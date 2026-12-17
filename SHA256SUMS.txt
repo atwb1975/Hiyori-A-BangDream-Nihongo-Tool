@@ -1,0 +1,9 @@
+# Hiyori LIVE 3.2 - Windows x64 release part checksums
+# Full archive after joining: 4d99dbfb4920452388b4eb94bf6a4e66d5cfb0782645fc3c1b94459f29f9ff8c  Hiyori-LIVE-3.2-Windows-x64.zip
+# Verify each downloaded part before joining:
+aa66259db2f5e41755bccf257ae9145b1a7551f34abd2e570734327461dea203  Hiyori-LIVE-3.2-Windows-x64.zip.001
+7307483452243b6cd9e26acdd71c974b7e689cc9edd65ec273f5e24d62e6a33d  Hiyori-LIVE-3.2-Windows-x64.zip.002
+e31ce0c5b878c0862ceef44e8e2c452376c66776ea98201ba489266b78783a1e  Hiyori-LIVE-3.2-Windows-x64.zip.003
+4d05a6ed2a985ce660a9cab4bf7fb9a149410e3b0abb18424fb174a2f1b64edd  Hiyori-LIVE-3.2-Windows-x64.zip.004
+d71de8816bf3f476984d73e43300eca245df8908016ed64024efdead3f12179d  Hiyori-LIVE-3.2-Windows-x64.zip.005
+7bf221eb2df51199a87021d52a4f03dd32e4153d7e05ccb69c574fc00d862907  Hiyori-LIVE-3.2-Windows-x64.zip.006
