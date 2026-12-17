@@ -58,4 +58,4 @@ cmd /c copy /b Hiyori-LIVE-3.2-Windows-x64.zip.001+Hiyori-LIVE-3.2-Windows-x64.z
 2. 双击 `Setup.exe`，按提示安装。安装程序未做 Windows 代码签名，请先核对来源与 SHA-256。
 3. 安装完成后可从桌面或开始菜单打开 **Hiyori Live**。
 
-完整安装与使用说明请阅读 [README-zh.txt](README-zh.txt)；压缩包内也有同一份说明。请从下载前算起预留约 35 GB 空间（下载、合并、解压和安装会占用多份空间），并优先选择 NTFS 等可保存大文件的磁盘。
+完整安装与使用说明请阅读 [README-zh.txt](README-zh.txt)；压缩包内也有同一份说明。请从下载前算起预留约 35 GB 空间（下载、合并、解压和安装会占用多份空间），并优先选择 NTFS 等可保存大文件的磁盘。合并并校验成功后，可以删除 6 个分卷（约 9.7 GB）；若保留分卷，请额外预留约 9.7 GB。
